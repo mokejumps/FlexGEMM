@@ -338,7 +338,7 @@ torch::Tensor expand_unique_build_sparse_conv_out_coords(
         >>>(
             valid_keys.size(0),
             Wo, Ho, Do,
-            valid_keys.data_ptr<T>(),
+            valid_keys.template data_ptr<T>(),
             out_coords.data_ptr<int32_t>(),
             serialize_func
         );
